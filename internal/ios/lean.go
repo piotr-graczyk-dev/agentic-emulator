@@ -65,6 +65,9 @@ var leanJobs = []string{
 	"com.apple.nanoprefsyncd.2",
 	// Continuity with the user's other devices (Handoff discovery, iPhone Mirroring widgets) and CarPlay.
 	"com.apple.rapportd", "com.apple.replicatord", "com.apple.carkitd",
+	// Intercom and Drop In. announced talks to rapportd (com.apple.CompanionLink); with rapportd
+	// off it was seen retrying that connection in a loop, logging about 2,000 lines a second.
+	"com.apple.announced",
 	// Screen Time usage tracking and Ask to Buy.
 	"com.apple.UsageTrackingAgent", "com.apple.askpermissiond",
 	// Shared with You, Memoji, Find My, Personal Voice. (Not FinanceKit's financed: without it
