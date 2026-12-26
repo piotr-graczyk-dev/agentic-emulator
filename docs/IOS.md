@@ -1219,7 +1219,8 @@ next boot:
   `mobileassetd` would also stage about 1 GB into the device;
 - News, HomeKit, Screen Time, significant locations and Apple Intelligence models;
 - photo analysis (memories, people), iCloud Mail and the music library;
-- settings sync to a paired Apple Watch, Continuity with other devices and CarPlay;
+- settings sync to a paired Apple Watch, Continuity with other devices, Intercom and Drop In, and
+  CarPlay;
 - Screen Time usage tracking, Ask to Buy, Shared with You, Memoji, Find My, Personal Voice,
   Image Playground and Genmoji;
 - Maps turn-by-turn navigation, Safari password monitoring and iCloud bookmark sync;
